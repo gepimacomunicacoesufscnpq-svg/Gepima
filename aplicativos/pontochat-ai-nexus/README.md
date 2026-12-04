@@ -59,3 +59,20 @@ GEPIMA/CNPq — UFS — Campus São Cristóvão
 
 [![Acessar aplicativo](https://img.shields.io/badge/ACESSAR_APLICATIVO-31078E?style=for-the-badge&logo=vercel&logoColor=white)](https://pontochat-ai-nexus.vercel.app/)
 
+
+## Galeria de interfaces
+
+Conheça as principais interfaces do PontoChat.AI Nexus.
+
+| 01 - Login | 02 - Dashboard |
+|:---:|:---:|
+| ![Login](imagens/01-tela-login.png) | ![Dashboard](imagens/02-tela-dashboard.png) |
+
+| 03 - Turmas | 04 - Conversas |
+|:---:|:---:|
+| ![Turmas](imagens/03-tela-turmas.png) | ![Conversas](imagens/04-tela-conversas.png) |
+
+| 05 - PontoCast | 06 - Diagnósticos |
+|:---:|:---:|
+| ![PontoCast](imagens/05-tela-pontocast.png) | ![Diagnósticos](imagens/06-tela-diagnosticos.png) |
+
