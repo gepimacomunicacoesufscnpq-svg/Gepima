@@ -54,3 +54,8 @@ Informações de autoria e licenciamento serão incorporadas após validação.
 GEPIMA/CNPq — UFS — Campus São Cristóvão
 
 [Voltar ao acervo de aplicativos](../README.md)
+
+## Acesso ao aplicativo online
+
+[![Acessar aplicativo](https://img.shields.io/badge/ACESSAR_APLICATIVO-31078E?style=for-the-badge&logo=vercel&logoColor=white)](https://pontochat-ai-nexus.vercel.app/)
+

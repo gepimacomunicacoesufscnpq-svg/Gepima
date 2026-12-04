@@ -13,6 +13,10 @@ Catálogo de aplicativos e produtos tecnológicos desenvolvidos no âmbito do GE
 
 Plataforma educacional voltada ao ensino de pontuação, textualidade e comunicação.
 
+[![Acessar aplicativo](https://img.shields.io/badge/ACESSAR_APLICATIVO-31078E?style=for-the-badge&logo=vercel&logoColor=white)](https://pontochat-ai-nexus.vercel.app/)
+
+### Informações e documentação
+
 - [Conhecer o projeto](pontochat-ai-nexus/)
 - [Código-fonte](pontochat-ai-nexus/codigo-fonte/)
 - [Histórico de versões](pontochat-ai-nexus/CHANGELOG.md)
