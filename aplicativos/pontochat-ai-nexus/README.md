@@ -96,3 +96,14 @@ A documentação reúne orientações de utilização, informações técnicas e
 
 **Status:** documentação preliminar, sujeita a revisão e validação.
 
+
+## Produção científica associada
+
+### ART01 - Recursos da escrita e textualidade nas práticas de comunicação digital
+
+Uma proposta de intervenção pedagógica com Aprendizagem Baseada em Projetos e PontoChat.ai Nexus.
+
+- [Informações do artigo científico](../../artigos-cientificos/pontochat-ai-nexus/art01/)
+- [Apêndices e materiais suplementares](../../artigos-cientificos/pontochat-ai-nexus/art01/materiais-suplementares/)
+- [Consultar toda a produção científica associada](../../artigos-cientificos/pontochat-ai-nexus/)
+
