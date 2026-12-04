@@ -1,7 +1,9 @@
 ﻿<p align="center">
-  <img src="codigo-fonte/public/brand/logo-horizontal.svg" width="420" alt="PontoChat.AI Nexus">
+  <img src="codigo-fonte/public/brand/logo-horizontal.svg" width="380" alt="PontoChat.AI Nexus">
 </p>
+
 # PontoChat.AI Nexus
+
 
 ![Versao](https://img.shields.io/badge/Versão-v0.1.0-31078E)
 ![Categoria](https://img.shields.io/badge/Categoria-Educação-CE0060)
@@ -78,5 +80,6 @@ Conheça as principais interfaces do PontoChat.AI Nexus.
 | 05 - PontoCast | 06 - Diagnósticos |
 |:---:|:---:|
 | ![PontoCast](imagens/05-tela-pontocast.png) | ![Diagnósticos](imagens/06-tela-diagnosticos.png) |
+
 
 
