@@ -8,6 +8,9 @@ Catálogo de aplicativos e produtos tecnológicos desenvolvidos no âmbito do GE
 
 ## PontoChat.AI Nexus
 
+<img src="pontochat-ai-nexus/codigo-fonte/public/brand/logo-icon.svg" width="100" alt="PontoChat.AI Nexus">
+
+
 ![Versão](https://img.shields.io/badge/Versão-v0.1.0-31078E)
 ![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-FF7900)
 
@@ -25,3 +28,4 @@ Plataforma educacional voltada ao ensino de pontuação, textualidade e comunica
 ---
 
 [Voltar ao acervo institucional](../README.md)
+
