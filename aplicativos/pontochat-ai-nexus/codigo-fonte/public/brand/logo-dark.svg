@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="700" viewBox="0 0 2200 700" role="img" aria-label="Pontochat.ai logo horizontal dark version">
+  <rect width="2200" height="700" fill="none"/>
+  <g transform="translate(70,120)">
+    <path d="M92 82 H300 Q360 82 360 142 V230 Q360 290 300 290 H188 L118 340 V290 H92 Q32 290 32 230 V142 Q32 82 92 82 Z" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="150" cy="187" r="36" fill="#FF8A00"/>
+    <text x="252" y="230" font-family="'Plus Jakarta Sans','Inter','Arial','Helvetica',sans-serif" font-size="118" font-weight="700" fill="#FFFFFF" text-anchor="middle">,</text>
+  </g>
+  <text x="520" y="330" font-family="'Plus Jakarta Sans','Inter','Arial','Helvetica',sans-serif" font-size="226" font-weight="800" fill="#FFFFFF">Pontochat.ai</text>
+  <text x="520" y="465" font-family="'Plus Jakarta Sans','Inter','Arial','Helvetica',sans-serif" font-size="70" font-weight="600" fill="#FFFFFF">Pontuação, textualidade e comunicação digital</text>
+</svg>

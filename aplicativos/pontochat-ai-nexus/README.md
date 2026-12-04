@@ -1,0 +1,56 @@
+﻿# PontoChat.AI Nexus
+
+![Versao](https://img.shields.io/badge/Versão-v0.1.0-31078E)
+![Categoria](https://img.shields.io/badge/Categoria-Educação-CE0060)
+![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-FF7900)
+
+## Sobre o aplicativo
+
+O PontoChat.AI Nexus é uma plataforma educacional voltada ao ensino de pontuação, textualidade e comunicação, integrando metodologias ativas e tecnologias digitais.
+
+## Funcionalidades
+
+- Simulador de conversas.
+- Atividades educacionais.
+- Habilidades da BNCC.
+- Biblioteca de recursos.
+- Nina IA.
+- Acompanhamento pedagógico.
+
+## Identificação
+
+| Informação | Descrição |
+|---|---|
+| Aplicativo | PontoChat.AI Nexus |
+| Versão | v0.1.0 |
+| Grupo | GEPIMA/CNPq |
+| Instituição | Universidade Federal de Sergipe |
+| Campus | São Cristóvão |
+
+## Estrutura do projeto
+
+- [Código-fonte](codigo-fonte/)
+- [Documentação](documentacao/)
+- [Imagens](imagens/)
+- [Histórico de versões](CHANGELOG.md)
+
+## Tecnologias
+
+- TypeScript
+- Vite
+- Bun
+- Supabase
+
+## Produção científica
+
+Artigos científicos e materiais suplementares associados ao aplicativo serão disponibilizados no acervo do GEPIMA/CNPq.
+
+## Autoria e licenciamento
+
+Informações de autoria e licenciamento serão incorporadas após validação.
+
+---
+
+GEPIMA/CNPq — UFS — Campus São Cristóvão
+
+[Voltar ao acervo de aplicativos](../README.md)

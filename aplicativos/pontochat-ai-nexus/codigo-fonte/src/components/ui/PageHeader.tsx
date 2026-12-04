@@ -1,0 +1,1 @@
+export function PageHeader({eyebrow,title,subtitle,right}:{eyebrow:string;title:string;subtitle?:string;right?:React.ReactNode}){return <div className="row wrap page-header-row"><div><div className="kicker">{eyebrow}</div><h1 className="page-title">{title}</h1>{subtitle&&<p className="page-sub">{subtitle}</p>}</div>{right}</div>}

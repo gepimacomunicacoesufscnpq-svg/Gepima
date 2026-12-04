@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Pontochat.ai favicon">
+  <rect width="64" height="64" rx="14" fill="#0F1F3D"/>
+  <path d="M16 15 H45 Q53 15 53 23 V37 Q53 45 45 45 H33 L24 52 V45 H19 Q11 45 11 37 V23 Q11 15 19 15 Z" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="24.5" cy="30.5" r="5.7" fill="#FF8A00"/>
+  <text x="39.5" y="37" font-family="'Plus Jakarta Sans','Inter','Arial','Helvetica',sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">,</text>
+</svg>
