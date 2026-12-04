@@ -83,3 +83,16 @@ Conheça as principais interfaces do PontoChat.AI Nexus.
 
 
 
+
+## Documentação do aplicativo
+
+A documentação reúne orientações de utilização, informações técnicas e fundamentos pedagógicos do PontoChat.AI Nexus.
+
+| Documento | Descrição | Acesso |
+|---|---|:---:|
+| Manual do usuário | Orientações de utilização do aplicativo | [PDF](documentacao/manual-do-usuario.pdf) |
+| Documentação técnica | Arquitetura, tecnologias e manutenção | [PDF](documentacao/documentacao-tecnica.pdf) |
+| Documentação pedagógica | Objetivos educacionais e estratégias de aprendizagem | [PDF](documentacao/documentacao-pedagogica.pdf) |
+
+**Status:** documentação preliminar, sujeita a revisão e validação.
+
